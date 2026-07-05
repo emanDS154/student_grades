@@ -1,0 +1,101 @@
+RegNo,Name,Subject,Semester,Marks,Attendance_%
+Mtech-DS26017,Tariq Mahmood,Statistics,Fall-2024,69.0,87.0
+Mtech-DS26003,Bilal Ahmed,Mathematics,Fall-2024,69.0,87.0
+Mtech-DS26005,Usman Tariq,Mathematics,Fall-2024,94.0,66.0
+Mtech-DS26005,Usman Tariq,English,Spring-2025,70.0,80.0
+Mtech-DS26013,Kashif Mehmood,English,Spring-2025,70.0,72.0
+Mtech-DS26011,Ali Raza,Statistics,Fall-2024,48.0,98.0
+Mtech-DS26009,Omar Farooq,Computer Science,Fall-2024,39.0,98.0
+Mtech-DS26012,Hina Shah,Physics,Spring-2025,69.0,80.0
+Mtech-DS26006,Zainab Iqbal,English,Fall-2024,78.0,93.0
+Mtech-DS26014,Nida Aslam,Physics,Fall-2024,62.0,61.0
+Mtech-DS26014,Nida Aslam,English,Fall-2024,62.0,87.0
+Mtech-DS26015,Faisal Javed,Physics,Spring-2025,96.0,92.0
+Mtech-DS26019,Adeel Hussain,English,Fall-2024,69.0,75.0
+Mtech-DS26002,Sara Khan,Physics,Fall-2024,36.0,80.0
+Mtech-DS26009,Omar Farooq,Mathematics,Spring-2025,42.0,94.0
+Mtech-DS26004,Ayesha Noor,Computer Science,Fall-2024,69.0,73.0
+Mtech-DS26012,Hina Shah,Statistics,Fall-2024,86.0,91.0
+Mtech-DS26011,Ali Raza,Mathematics,Spring-2025,69.0,60.0
+Mtech-DS26016,Rabia Saeed,Statistics,Spring-2025,86.0,71.0
+Mtech-DS26017,Tariq Mahmood,English,Fall-2024,93.0,80.0
+Mtech-DS26010,Mariam Yousaf,English,Fall-2024,71.0,94.0
+Mtech-DS26008,Fatima Riaz,Statistics,Fall-2024,69.0,70.0
+Mtech-DS26005,Usman Tariq,Computer Science,Spring-2025,81.0,94.0
+Mtech-DS26008,Fatima Riaz,Mathematics,Fall-2024,94.0,88.0
+Mtech-DS26010,Mariam Yousaf,Physics,Spring-2025,67.0,82.0
+Mtech-DS26015,Faisal Javed,Statistics,Fall-2024,37.0,98.0
+Mtech-DS26018,Sana Malik,Mathematics,Spring-2025,88.0,82.0
+Mtech-DS26019,Adeel Hussain,Computer Science,Fall-2024,69.0,83.0
+Mtech-DS26018,Sana Malik,Physics,Spring-2025,35.0,78.0
+Mtech-DS26008,Fatima Riaz,Computer Science,Fall-2024,43.0,83.0
+Mtech-DS26010,Mariam Yousaf,Statistics,Fall-2024,78.0,99.0
+Mtech-DS26003,Bilal Ahmed,Computer Science,Fall-2024,49.0,62.0
+Mtech-DS26007,Hamza Sheikh,Computer Science,Spring-2025,96.0,99.0
+Mtech-DS26019,Adeel Hussain,Mathematics,Fall-2024,89.0,70.0
+Mtech-DS26003,Bilal Ahmed,English,Fall-2024,69.0,66.0
+Mtech-DS26005,Usman Tariq,Statistics,Spring-2025,38.0,80.0
+Mtech-DS26007,Hamza Sheikh,Statistics,Spring-2025,60.0,84.0
+Mtech-DS26013,Kashif Mehmood,Statistics,Spring-2025,66.0,66.0
+Mtech-DS26014,Nida Aslam,Computer Science,Spring-2025,76.0,65.0
+Mtech-DS26017,Tariq Mahmood,Physics,Fall-2024,69.0,96.0
+Mtech-DS26014,Nida Aslam,Statistics,Fall-2024,69.0,79.0
+Mtech-DS26006,Zainab Iqbal,Physics,Fall-2024,88.0,88.0
+Mtech-DS26011,Ali Raza,Computer Science,Spring-2025,69.0,60.0
+Mtech-DS26013,Kashif Mehmood,Mathematics,Fall-2024,38.0,89.0
+Mtech-DS26018,Sana Malik,Computer Science,Spring-2025,36.0,85.0
+Mtech-DS26005,Usman Tariq,Physics,Fall-2024,78.0,67.0
+Mtech-DS26006,Zainab Iqbal,Mathematics,Fall-2024,40.0,63.0
+Mtech-DS26007,Hamza Sheikh,English,Spring-2025,69.0,83.0
+Mtech-DS26006,Zainab Iqbal,Statistics,Fall-2024,96.0,95.0
+Mtech-DS26019,Adeel Hussain,Physics,Spring-2025,90.0,76.0
+Mtech-DS26003,Bilal Ahmed,Statistics,Fall-2024,55.0,68.0
+Mtech-DS26015,Faisal Javed,Mathematics,Fall-2024,64.0,70.0
+Mtech-DS26012,Hina Shah,Computer Science,Fall-2024,76.0,72.0
+Mtech-DS26012,Hina Shah,Mathematics,Spring-2025,61.0,68.0
+Mtech-DS26020,Amna Siddiqui,Physics,Fall-2024,93.0,95.0
+Mtech-DS26001,Ahmed Ali,English,Fall-2024,58.0,62.0
+Mtech-DS26009,Omar Farooq,English,Fall-2024,75.0,87.0
+Mtech-DS26003,Bilal Ahmed,Physics,Fall-2024,94.0,75.0
+Mtech-DS26010,Mariam Yousaf,Mathematics,Fall-2024,46.0,93.0
+Mtech-DS26018,Sana Malik,English,Spring-2025,66.0,65.0
+Mtech-DS26015,Faisal Javed,Computer Science,Spring-2025,35.0,86.0
+Mtech-DS26019,Adeel Hussain,Statistics,Fall-2024,93.0,65.0
+Mtech-DS26017,Tariq Mahmood,Computer Science,Spring-2025,69.0,76.0
+Mtech-DS26004,Ayesha Noor,Statistics,Spring-2025,87.0,61.0
+Mtech-DS26008,Fatima Riaz,English,Spring-2025,35.0,67.0
+Mtech-DS26001,Ahmed Ali,Computer Science,Spring-2025,69.0,80.0
+Mtech-DS26007,Hamza Sheikh,Physics,Fall-2024,82.0,74.0
+Mtech-DS26018,Sana Malik,Statistics,Fall-2024,66.0,63.0
+Mtech-DS26011,Ali Raza,Physics,Spring-2025,69.0,73.0
+Mtech-DS26008,Fatima Riaz,Physics,Spring-2025,69.0,60.0
+Mtech-DS26001,Ahmed Ali,Statistics,Fall-2024,56.0,61.0
+Mtech-DS26001,Ahmed Ali,Mathematics,Fall-2024,86.0,88.0
+Mtech-DS26012,Hina Shah,English,Spring-2025,85.0,91.0
+Mtech-DS26002,Sara Khan,Mathematics,Fall-2024,64.0,97.0
+Mtech-DS26001,Ahmed Ali,Physics,Fall-2024,49.0,67.0
+Mtech-DS26020,Amna Siddiqui,English,Fall-2024,53.0,79.0
+Mtech-DS26009,Omar Farooq,Physics,Spring-2025,69.0,92.0
+Mtech-DS26002,Sara Khan,Statistics,Fall-2024,83.0,86.0
+Mtech-DS26004,Ayesha Noor,English,Spring-2025,43.0,85.0
+Mtech-DS26010,Mariam Yousaf,Computer Science,Fall-2024,96.0,83.0
+Mtech-DS26014,Nida Aslam,Mathematics,Spring-2025,69.0,81.0
+Mtech-DS26016,Rabia Saeed,Mathematics,Fall-2024,61.0,68.0
+Mtech-DS26016,Rabia Saeed,Computer Science,Fall-2024,85.0,83.0
+Mtech-DS26009,Omar Farooq,Statistics,Fall-2024,41.0,68.0
+Mtech-DS26020,Amna Siddiqui,Computer Science,Spring-2025,53.0,85.0
+Mtech-DS26020,Amna Siddiqui,Mathematics,Fall-2024,37.0,79.0
+Mtech-DS26011,Ali Raza,English,Spring-2025,39.0,85.0
+Mtech-DS26004,Ayesha Noor,Mathematics,Fall-2024,73.0,77.0
+Mtech-DS26016,Rabia Saeed,Physics,Spring-2025,96.0,96.0
+Mtech-DS26002,Sara Khan,Computer Science,Fall-2024,67.0,71.0
+Mtech-DS26017,Tariq Mahmood,Mathematics,Spring-2025,69.0,61.0
+Mtech-DS26007,Hamza Sheikh,Mathematics,Spring-2025,48.0,80.0
+Mtech-DS26006,Zainab Iqbal,Computer Science,Spring-2025,97.0,80.0
+Mtech-DS26013,Kashif Mehmood,Computer Science,Fall-2024,49.0,88.0
+Mtech-DS26002,Sara Khan,English,Spring-2025,92.0,81.0
+Mtech-DS26015,Faisal Javed,English,Spring-2025,96.0,72.0
+Mtech-DS26004,Ayesha Noor,Physics,Spring-2025,38.0,80.0
+Mtech-DS26013,Kashif Mehmood,Physics,Fall-2024,57.0,98.0
+Mtech-DS26016,Rabia Saeed,English,Spring-2025,93.0,91.0
+Mtech-DS26020,Amna Siddiqui,Statistics,Spring-2025,86.0,92.0
