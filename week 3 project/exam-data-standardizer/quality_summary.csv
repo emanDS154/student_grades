@@ -1,0 +1,7 @@
+department,total_rows,clean_rows,flagged_rows,clean_pct
+arts_department,10,9,1,90.0
+business_department,10,8,2,80.0
+cs_department,10,7,3,70.0
+engineering_department,10,8,2,80.0
+medical_department,11,8,3,72.7
+science_department,10,9,1,90.0

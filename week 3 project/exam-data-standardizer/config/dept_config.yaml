@@ -1,0 +1,72 @@
+# =====================================================================
+# DEPARTMENT CONFIGURATION FILE
+# =====================================================================
+# This is the heart of the "config-driven" pipeline.
+# To onboard a NEW department, you do NOT touch any code -
+# you just add a new block here describing its file format.
+#
+# Fields explained:
+#   file            : csv filename inside the data/ folder
+#   id_col          : column that holds the student ID
+#   name_col        : column that holds the student name
+#   date_col        : column that holds the exam date
+#   date_format     : strptime format used by that department
+#   marks_type      : one of "percentage", "gpa_4", "letter", "fraction"
+#   marks_col       : column with the marks/score/grade
+#   total_marks_col : (only for "fraction" type) column with total marks
+# =====================================================================
+
+cs_department:
+  file: cs_department.csv
+  id_col: StudentID
+  name_col: StudentName
+  date_col: ExamDate
+  date_format: "%d-%m-%Y"
+  marks_type: percentage
+  marks_col: Marks
+
+business_department:
+  file: business_department.csv
+  id_col: Std_No
+  name_col: Name
+  date_col: Date
+  date_format: "%m/%d/%Y"
+  marks_type: gpa_4
+  marks_col: Score
+
+engineering_department:
+  file: engineering_department.csv
+  id_col: Roll_Number
+  name_col: Full_Name
+  date_col: Exam_Date
+  date_format: "%Y/%m/%d"
+  marks_type: percentage
+  marks_col: Percentage
+
+arts_department:
+  file: arts_department.csv
+  id_col: ID
+  name_col: StudentName
+  date_col: TestDate
+  date_format: "%d/%m/%Y"
+  marks_type: letter
+  marks_col: Grade
+
+science_department:
+  file: science_department.csv
+  id_col: StuID
+  name_col: Name
+  date_col: Date_of_Exam
+  date_format: "%d-%b-%Y"
+  marks_type: fraction
+  marks_col: Marks_Obtained
+  total_marks_col: Total_Marks
+
+medical_department:
+  file: medical_department.csv
+  id_col: MedStdID
+  name_col: StudentFullName
+  date_col: ExamDate
+  date_format: "%Y-%m-%d"
+  marks_type: percentage
+  marks_col: Percent_Score
